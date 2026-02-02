@@ -1,0 +1,13 @@
+{
+  "name": "membership-payment-parser",
+  "version": "1.0.0",
+  "main": "parser.js",
+  "scripts": {
+    "parse": "node parser.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
